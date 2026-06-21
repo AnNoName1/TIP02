@@ -1,5 +1,16 @@
 # Warhammer 40k 10th Calc API
 
+---
+
+> ## 📋 [Академический отчёт: сопоставление с практическими занятиями курса ТИП](POW_REPORT.md)
+>
+> **Студент:** Олбутов А.А., ЭФМО-01-25 · **Дисциплина:** Технологии индустриального программирования · **Семестр:** 2, 2025–2026
+>
+> Отчёт охватывает 16 практических занятий курса, включает Proof of Work (скриншоты из stage-окружения), листинги реального кода и ссылки на все репозитории проекта.
+> **[→ Открыть POW\_REPORT.md](POW_REPORT.md)**
+
+---
+
 **Version:** 1.0
 
 A high-performance backend engine for simulating combat outcomes in Warhammer 40,000 10th Edition. This project follows the [Standard Go Project Layout](https://github.com/golang-standards/project-layout) and serves as the backend for the "Industrial Programming Technologies" course.
